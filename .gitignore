@@ -1,0 +1,35 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+
+# Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+
+# Local PostgreSQL data
+pgdata/
+postgres-data/
+*.dump
+*.backup
+
+# Generated build and temporary review output
+build/
+dist/
+tmp/
+output/tmp/
+*.elf
+*.map
+*.hex
+*.bin
+*.uf2
+
+# OS files
+Thumbs.db
+.DS_Store
